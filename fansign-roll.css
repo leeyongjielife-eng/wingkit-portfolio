@@ -1,0 +1,34 @@
+.fansign-roll-section{border-top:1px solid var(--line,#d9d9ce);margin:30px 0 0;padding:28px 0 0;min-width:0}
+.fansign-roll-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:14px}
+.fansign-roll-head h3{font:normal clamp(25px,3.1vw,38px)/1.22 Georgia,"Noto Serif SC",serif;margin:4px 0 8px;color:#293329}
+.fansign-roll-head p:not(.eyebrow){font-size:16px;color:#525a51;max-width:64ch;margin:0;line-height:1.6}
+.fansign-roll-controls{display:flex;gap:5px;flex-wrap:wrap;min-width:max-content}
+.fansign-roll-controls button{min-height:39px;padding:7px 11px;border:1px solid #cbd5c6;border-radius:4px;background:#f3f6ed;color:#28473a;font:650 13px/1.35 system-ui,sans-serif;cursor:pointer}
+.fansign-roll-controls button:hover:not(:disabled){background:#dbe6d9}
+.fansign-roll-controls button:disabled{opacity:.43;cursor:default}
+.fansign-roll-track{list-style:none;padding:3px 3px 12px;margin:0;width:100%;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(244px,29%);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:3px;scrollbar-color:#8aa38e #e4e9dd}
+.fansign-roll-item{margin:0;padding:0;min-width:0;scroll-snap-align:start}
+.fansign-roll-card{display:flex;flex-direction:column;gap:0;min-width:0;height:100%;background:#fbfaf5;border:1px solid #dce2d4;border-radius:8px;overflow:hidden;color:#26332a;text-decoration:none}
+.fansign-roll-card:hover{border-color:#73937c}
+.fansign-roll-card:focus-visible{outline-offset:-3px}
+.fansign-roll-image{display:block;height:clamp(190px,22vw,255px);background:#e8ebe3}
+.fansign-roll-card.xhs .fansign-roll-image{background:#ece9e0}
+.fansign-roll-image img{width:100%;height:100%;object-fit:contain;display:block}
+.fansign-roll-body{display:grid;gap:3px;padding:10px 13px}
+.fansign-roll-body strong{font-size:16px;line-height:1.35}
+.fansign-roll-byline,.fansign-roll-stats,.fansign-roll-note{font-size:13px;color:#4e5e53;line-height:1.55;font-weight:500}
+.fansign-roll-section .fansign-roll-note{margin:9px 0 0}
+@media(max-width:700px){.fansign-roll-head{align-items:start;flex-direction:column;gap:9px}.fansign-roll-track{grid-auto-columns:minmax(205px,69%)}}
+@media(prefers-reduced-motion:reduce){.fansign-roll-track{scroll-behavior:auto}}
+
+
+.coretime-share-phone-grid{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,3vw,34px);align-items:start}
+.coretime-share-phone-grid>li{min-width:0}
+.coretime-share-phone{margin:0;min-width:0}
+.coretime-share-phone .phone-reader-device{margin-inline:auto;width:min(100%,252px)}
+.coretime-share-phone .phone-douyin-native{height:var(--share-player-height,700px)}
+.coretime-share-phone figcaption{text-align:center;padding-top:10px}
+.coretime-share-phone .coretime-share-byline{font-size:14px;line-height:1.5;font-weight:740;color:#2a4536;margin:0}
+.coretime-share-caption{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;column-gap:12px;color:#4e5e53;font-size:13px}
+.coretime-share-caption .src-link{min-height:34px}
+@media(max-width:640px){.coretime-share-phone-grid{grid-template-columns:minmax(0,1fr);row-gap:24px}.coretime-share-phone .phone-reader-device{width:min(100%,242px)}}
